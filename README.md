@@ -4,7 +4,11 @@ Persistent shared project memory across Cursor and other MCP clients via remote 
 
 ## Quick Setup
 
-### Cursor (`~/.cursor/mcp.json` or `.cursor/mcp.json`)
+### One-Click Install (Cursor)
+
+[Install ContextDrop in Cursor](https://usecontextdrop.com/docs/mcp/cursor?install=1)
+
+### Manual Setup (`~/.cursor/mcp.json` or `.cursor/mcp.json`)
 
 ```json
 {"mcpServers":{"contextdrop":{"url":"https://mcp.usecontextdrop.com/mcp"}}}
