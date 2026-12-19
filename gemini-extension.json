@@ -1,0 +1,10 @@
+{
+  "name": "contextdrop",
+  "version": "1.0.0",
+  "description": "Persistent shared project memory across AI coding sessions and clients via remote Streamable HTTP MCP.",
+  "mcpServers": {
+    "contextdrop": {
+      "httpUrl": "https://mcp.usecontextdrop.com/mcp"
+    }
+  }
+}
